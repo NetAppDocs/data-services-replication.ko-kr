@@ -311,15 +311,12 @@
   <block id="a1123cd59d7bd876c080c33906ae65ce" category="list-text">*서비스*: 문제가 관련된 서비스를 선택하십시오. 예를 들어, 콘솔 내 워크플로 또는 기능과 관련된 기술 지원 문제인 경우 *NetApp Console*을 선택하십시오.</block>
   <block id="987df7518e2afb50a860647c832afd13" category="list-text">*시스템*: 스토리지에 적용되는 경우 *Cloud Volumes ONTAP* 또는 *온프레미스*를 선택한 다음 관련 작업 환경을 선택하십시오.</block>
   <block id="8f8e8a86e5f52b6186a37bdf266c4320" category="paragraph">시스템 목록은 상단 배너에서 선택한 NetApp Console 조직 및 NetApp Console 에이전트의 범위 내에 있습니다.</block>
-  <block id="77c89527ec8a9f89b24c5579d19b3b4b" category="paragraph"><block ref="77c89527ec8a9f89b24c5579d19b3b4b" category="inline-image-macro-rx" type="image"></block></block>
   <block id="178fdaf97b1d1577437f11ee9d5e5229" category="paragraph">이 오류는 NSS 계정과 해당 계정이 연결된 등록 회사가 NetApp Console 계정 일련 번호(예: 960xxxx) 또는 작업 환경 일련 번호에 대한 등록 회사와 일치하지 않음을 의미할 수 있습니다. 다음 옵션 중 하나를 사용하여 지원을 요청할 수 있습니다.</block>
   <block id="e1100b46295d42ed50ba7a4630710164" category="section-title">지원 사례 관리</block>
   <block id="316508a3483178100806a9d44b49aba2" category="paragraph">Console에서 활성 및 해결된 지원 사례를 직접 확인하고 관리할 수 있습니다. NSS 계정 및 회사와 관련된 사례를 관리할 수 있습니다.</block>
   <block id="9163e8bca6fd93c080d35ab49e3efdfa" category="list-text">NetApp Console에서 *도움말 &gt; 지원*을 선택하십시오.</block>
   <block id="2019fd19051c3ef493dbbb9ca65bab87" category="list-text">*사례 관리*를 선택하고, 메시지가 표시되면 NSS 계정을 Console에 추가하세요.</block>
   <block id="75e54e3a6fdbf43ed890669e079d7594" category="paragraph">*케이스 관리* 페이지에는 Console 사용자 계정과 연결된 NSS 계정과 관련된 미결 케이스가 표시됩니다. 이 NSS 계정은 *NSS 관리* 페이지 상단에 표시되는 계정과 동일합니다.</block>
-  <block id="8ac6be88c1aa79062825a147fb263b0e" category="list-text"><block ref="500a336e7ba1c54bcffba4e27bda4eb6" category="inline-image-macro-rx" type="image"></block>를 선택한 다음 표시할 열을 선택하여 표에 표시되는 열을 변경합니다.</block>
-  <block id="049b7b9fab1242f5e715952973c9474d" category="list-text"><block ref="7381d9baeaf62eb099ce84f1a21ed5ca" category="inline-image-macro-rx" type="image"></block>를 선택하고 사용 가능한 옵션 중 하나를 선택하여 기존 케이스를 관리합니다.</block>
   <block id="f17ab3d25fc42bd37c8ea7d6575db636" category="paragraph">콘솔에 로그인하려면 NetApp 지원 사이트 자격 증명을 사용하거나 이메일과 비밀번호를 사용하여 NetApp 클라우드 로그인을 등록할 수 있습니다.<block ref="3546779ff62edcb806e94b283f4a603a" category="inline-link-rx"></block>.</block>
   <block id="a51fe4f2726f572c4786f169e71483f9" category="paragraph">FSx for ONTAP 파일 시스템을 소스 또는 대상으로 하는 복제 관계는 NetApp Workload Factory에서 관리됩니다. 콘솔 시스템 페이지에서 FSx for ONTAP 파일 시스템을 선택하여 이러한 관계를 관리할 수 있습니다.</block>
   <block id="7dff89424de2c82ff275391de61f441a" category="paragraph">비FSx for ONTAP 복제 관계를 관리하려면 2단계로 계속 진행하십시오.</block>
@@ -346,16 +343,12 @@
   <block id="bd33c4539c7d6985f6edafd4a4f2ba1d" category="list-text">위에서 사용한 Console 계정 일련 번호(960xxxx)를 복사하여 일련 번호 필드에 입력하십시오. 이렇게 하면 계정 처리 속도가 빨라집니다.</block>
   <block id="9b1f48f88cd439b7a50fe3e76eb8a853" category="list-text">아래 단계를 완료하여 새 NSS 계정을 Console 로그인과 연결하세요. <block ref="2f3aba04ec49ee5f0573a6c80a1b9df2" category="inline-xref-macro-rx"></block></block>
   <block id="e7e9f49f4584c68b9d97c578e73b7583" category="list-text">콘솔 오른쪽 상단에서 도움말 아이콘을 선택한 다음 *지원*을 선택하십시오.</block>
-  <block id="38fc1b337c0ea26463916fc2913205c1" category="paragraph"><block ref="38fc1b337c0ea26463916fc2913205c1" category="inline-image-macro-rx" type="image"></block></block>
   <block id="629757336278be576456cf315303b178" category="paragraph">NetApp 지원 사이트 계정을 얻으셨으면 <block ref="2f3aba04ec49ee5f0573a6c80a1b9df2" category="inline-xref-macro-rx"></block> 아래의 단계를 완료하여 해당 계정을 콘솔 로그인과 연결하십시오.</block>
   <block id="f22d1a855e255746a6b925a3b22f7838" category="paragraph">NetApp Support Site 자격 증명을 Console 계정과 연결하면 Cloud Volumes ONTAP에 대한 다음 주요 워크플로를 활성화할 수 있습니다.</block>
   <block id="f3cd224f9506684fa3b5e2b89b2a566c" category="paragraph">콘솔에서 라이센스 키를 업로드하고 구매하신 기간 동안 구독을 활성화하려면 NSS 계정을 제공해야 합니다. 여기에는 기간 갱신 시 자동 업데이트가 포함됩니다.</block>
   <block id="daf104544b5203a46e1580e1b8583f1f" category="paragraph">NetApp Console 계정에 NSS 자격 증명을 연결하는 것은 Console 사용자 로그인에 연결된 NSS 계정과 다릅니다.</block>
   <block id="5bc1315a63455544e7a917a7cc968939" category="paragraph">이 NSS 자격 증명은 사용자의 특정 Console 계정 ID와 연결되어 있습니다. Console 조직에 속한 사용자는 *지원 &gt; NSS 관리*에서 이러한 자격 증명에 액세스할 수 있습니다.</block>
-  <block id="7019a39846e9a2c7f7a80eaba91e4a41" category="paragraph"><block ref="7019a39846e9a2c7f7a80eaba91e4a41" category="inline-image-macro-rx" type="image"></block></block>
   <block id="7687b0a57d5cb728d9fb892dfc814715" category="paragraph">이러한 작업을 통해 Console은 라이센스 다운로드, 소프트웨어 업그레이드 확인 및 향후 지원 등록과 같은 작업에 NSS 계정을 사용할 수 있습니다.</block>
-  <block id="1d593c3f7480ada9580d93cd753c3f93" category="paragraph">이는 시스템에서 생성된 ID로, 사용자의 이메일 주소와 연결됩니다. *NSS 관리* 페이지의 <block ref="5444f6f0c3983523c8933a1864b2b390" category="inline-image-macro-rx" type="image"></block> 메뉴에서 사용자의 이메일 주소를 확인할 수 있습니다.</block>
-  <block id="872eaae7deb6035c20f9bfe6deefd03d" category="list-text">로그인 자격 증명 토큰을 갱신해야 하는 경우 <block ref="5444f6f0c3983523c8933a1864b2b390" category="inline-image-macro-rx" type="image"></block> 메뉴에 *자격 증명 업데이트* 옵션이 있습니다.</block>
   <block id="403f4a170e2d1c03d329e0f0dd8d1b84" category="section-title">2026년 4월 13일</block>
   <block id="56ed5396ea479b4ed31e75f97a4377c7" category="paragraph">향상되고 재구성된 BlueXP 기반 위에 구축된 NetApp Console은 온프레미스 및 클라우드 환경 전반에 걸쳐 엔터프라이즈급 NetApp 스토리지 및 NetApp Data Services를 중앙 집중식으로 관리할 수 있도록 지원하며, 실시간 인사이트, 더욱 빠른 워크플로, 그리고 높은 보안성과 규정 준수를 보장하는 간소화된 관리 기능을 제공합니다.</block>
   <block id="79964b441fca8822ab19b6baa88e278c" category="paragraph">변경 사항에 대한 자세한 내용은 <block ref="b78e17cf58c4e309929c8d6a69594c7d" category="inline-link-macro-rx"></block>을 참조하십시오.</block>
@@ -437,4 +430,11 @@
   <block id="d9522f626d1f11986cc977648b439857" category="doc">NetApp Replication 관련 법적 고지</block>
   <block id="191ecd665d4f23df6751be84c28cd454" category="doc">NetApp Replication 관련 도움을 받으세요</block>
   <block id="ae26b22ee1188368a5b1e99847061389" category="doc">NetApp Replication 지원을 등록하십시오.</block>
+  <block id="6a01d74a3f012349cadafc7f0c97c86d" category="paragraph"><block ref="6a01d74a3f012349cadafc7f0c97c86d" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="e461a14ef18284f75a2b6063d614da64" category="list-text"><block ref="561341289de713dd5ea2cd49d1743cab" category="inline-image-macro-rx" type="image"></block>를 선택한 다음 표시할 열을 선택하여 표에 표시되는 열을 변경합니다.</block>
+  <block id="cb70a108f4a6413201209cb4b6024938" category="list-text"><block ref="babe7781192bcd33c63a8532a0937e8b" category="inline-image-macro-rx" type="image"></block>를 선택하고 사용 가능한 옵션 중 하나를 선택하여 기존 케이스를 관리합니다.</block>
+  <block id="9c0825883c050c64e9b59af470120939" category="paragraph"><block ref="9c0825883c050c64e9b59af470120939" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="357be4e47fe6e7132dca092006062510" category="paragraph"><block ref="357be4e47fe6e7132dca092006062510" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="848755f433bd66788db4d5c6e554252d" category="paragraph">이는 시스템에서 생성된 ID로, 사용자의 이메일 주소와 연결됩니다. *NSS 관리* 페이지의 <block ref="6a3f89871d33c6cbc194f4f6a8275a65" category="inline-image-macro-rx" type="image"></block> 메뉴에서 사용자의 이메일 주소를 확인할 수 있습니다.</block>
+  <block id="5c680c883d2069f8039766ada41f7c1f" category="list-text">로그인 자격 증명 토큰을 갱신해야 하는 경우 <block ref="6a3f89871d33c6cbc194f4f6a8275a65" category="inline-image-macro-rx" type="image"></block> 메뉴에 *자격 증명 업데이트* 옵션이 있습니다.</block>
 </blocks>
